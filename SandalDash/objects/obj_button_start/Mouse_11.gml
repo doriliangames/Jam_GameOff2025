@@ -1,0 +1,2 @@
+image_xscale=current_xscale;
+image_yscale=current_yscale;

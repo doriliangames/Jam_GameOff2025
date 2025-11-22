@@ -1,0 +1,1 @@
+ target = instance_find(obj_to_move, 0);
